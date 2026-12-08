@@ -1,0 +1,11 @@
+.trae/
+.trae-html-share-packages/
+.screenshots/
+.devin/
+.idea/
+__pycache__/
+prompt/
+exports/
+tools/
+性能优化思路.md
+浏览器说明.md
